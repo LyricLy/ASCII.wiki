@@ -24,7 +24,7 @@ Finally, the link. This should be a direct, raw link to your cog. Don't link to 
 
 Once you're done creating your JSON file, it's time to upload it! 
 
-Go to [here](https://github.com/916253/Kurisu/new/master/addons).
+Go to [here](https://github.com/LyricLy/Selfbot-Cogs/new/master/cogs).
 
 Write a filename such as "my_cog.json" in the "Name your file..." box. The part before the ".json" will be what users have to enter in to install your cog. 
 Paste your JSON code into the box. 
