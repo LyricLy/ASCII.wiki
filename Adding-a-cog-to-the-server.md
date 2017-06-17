@@ -27,8 +27,7 @@ Once you're done creating your JSON file, it's time to upload it!
 Go to [here](https://github.com/LyricLy/Selfbot-Cogs/new/master/cogs).
 
 Write a filename such as "my_cog.json" in the "Name your file..." box. The part before the ".json" will be what users have to enter in to install your cog. 
-Paste your JSON code into the box. 
-Press the "Propose new file" button.
+Paste your JSON code into the box, then press the "Propose new file" button.
 Press "New pull request" then "Done"
 
 ## You're done!
